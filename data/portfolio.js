@@ -370,12 +370,28 @@ certificates: [
       ar: "رسالة توصية أكاديمية"
     },
     issuer: {
-      fr: "Deux professeurs",
-      en: "Two Professors",
-      ar: "أستاذان جامعيان"
+      fr: "Professeur",
+      en: "Professor",
+      ar: "أستاذ جامعي"
     },
     year: "2026",
     file: "assets/certificates/academic-recommendation.pdf",
+    link: "",
+    image: ""
+  },
+  {
+    title: {
+      fr: "Lettre de recommandation académique",
+      en: "Academic Recommendation Letter",
+      ar: "رسالة توصية أكاديمية"
+    },
+    issuer: {
+      fr: "Professeur",
+      en: "Professor",
+      ar: "أستاذ جامعي"
+    },
+    year: "2026",
+    file: "assets/certificates/academic-recommendation2.pdf",
     link: "",
     image: ""
   }
