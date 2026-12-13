@@ -386,7 +386,7 @@ window.PORTFOLIO_DATA = {
   },
 
   contact: {
-    email: "eljabli.zineb@etu.uae.ac.ma",
+    email: "zinebmzouz@gmail.com",
     phone: "",
     links: []
   }
