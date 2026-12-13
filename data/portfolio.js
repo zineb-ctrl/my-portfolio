@@ -55,15 +55,15 @@ window.PORTFOLIO_DATA = {
     },
     photoShape: "circle"
   },
-  about: {
-    bio: {
-      fr: "Je suis étudiante en traduction à l'École Supérieure Roi Fahd de Traduction à Tanger. Titulaire d'une licence en enseignement secondaire, spécialité langue anglaise, obtenue à l'École Supérieure de l'Éducation et de la Formation de Kénitra.\n\nPassionnée par les langues et les échanges interculturels, je développe mes compétences en traduction, en recherche terminologique et en communication. Mon parcours académique et mes expériences m'ont permis de renforcer mon sens de l'organisation, ma rigueur et ma capacité à communiquer avec différents publics.",
+ about: {
+  bio: {
+    fr: "Je suis étudiante en traduction à l'École Supérieure Roi Fahd de Traduction à Tanger. Titulaire d'une licence en enseignement secondaire, spécialité langue anglaise, obtenue à l'École Supérieure de l'Éducation et de la Formation de Kénitra.\n\nPassionnée par les langues et les échanges interculturels, je développe mes compétences en traduction, en recherche terminologique et en communication.\n\nMon parcours académique et mes expériences m'ont permis de renforcer mon sens de l'organisation, ma rigueur et ma capacité à communiquer avec différents publics.",
 
-      en: "I am a translation student at the King Fahd School of Translation in Tangier. I hold a Bachelor's degree in Secondary Education, specialising in English Language Teaching, from the Higher School of Education and Training in Kenitra.\n\nPassionate about languages and intercultural communication, I am developing my skills in translation, terminology research and communication. My academic background and professional experiences have strengthened my organisational skills, attention to detail and ability to communicate with different audiences.",
+    en: "I am a translation student at the King Fahd School of Translation in Tangier. I hold a Bachelor's degree in Secondary Education, specialising in English Language Teaching, from the Higher School of Education and Training in Kenitra.\n\nPassionate about languages and intercultural communication, I am developing my skills in translation, terminology research and communication.\n\nMy academic background and professional experiences have strengthened my organisational skills, attention to detail and ability to communicate with different audiences.",
 
-      ar: "أنا طالبة في الترجمة بمدرسة الملك فهد العليا للترجمة بطنجة، وحاصلة على الإجازة في التربية، تخصص التعليم الثانوي، اللغة الإنجليزية، من المدرسة العليا للتربية والتكوين بالقنيطرة.\n\nأهتم باللغات والترجمة والتواصل بين الثقافات، وأسعى إلى تطوير مهاراتي في الترجمة والبحث المصطلحي والتواصل. وقد ساهم مساري الأكاديمي وتجربتي المهنية في تعزيز مهاراتي التنظيمية ودقتي وقدرتي على التواصل مع مختلف الفئات."
-    }
-  },
+    ar: "أنا طالبة في الترجمة بمدرسة الملك فهد العليا للترجمة بطنجة، وحاصلة على الإجازة في التربية، تخصص التعليم الثانوي، اللغة الإنجليزية، من المدرسة العليا للتربية والتكوين بالقنيطرة.\n\nأهتم باللغات والترجمة والتواصل بين الثقافات، وأسعى إلى تطوير مهاراتي في الترجمة والبحث المصطلحي والتواصل. وقد ساهم مساري الأكاديمي وتجربتي المهنية في تعزيز مهاراتي التنظيمية ودقتي وقدرتي على التواصل مع مختلف الفئات."
+  }
+},
 
   languages: [
     {
