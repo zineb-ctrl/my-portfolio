@@ -21,7 +21,7 @@ window.PORTFOLIO_DATA = {
       id: "journey",
       show: true
     }, {
-      id: "certificates",
+      id: "certificates & recommendations",
       show: true
     } ],
     menuFlags: {
