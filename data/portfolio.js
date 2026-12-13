@@ -346,38 +346,40 @@ window.PORTFOLIO_DATA = {
     }
   ],
 
-  certificates: [ {
+certificates: [
+  {
     title: {
-      fr: "Baccalauréat – Science Expérimentale ",
-      en: "Baccalaureate – Experimental Sciences",
-      ar: "البكالوريا – العلوم التجريبية"
+      fr: "Certificat de formation",
+      en: "Training Certificate",
+      ar: "شهادة تكوين"
     },
     issuer: {
-      fr: "Ministère de l'Éducation nationale",
-      en: "Ministry of National Education",
-      ar: "وزارة التربية الوطنية"
+      fr: "Organisme de formation",
+      en: "Training Institution",
+      ar: "مؤسسة التكوين"
     },
-    year: "2023",
-    file: "assets/certificates/baccalaureate.pdf",
+    year: "2026",
+    file: "assets/certificates/training-certificate.pdf",
     link: "",
     image: ""
   },
   {
     title: {
-      fr: "Licence en éducation – Enseignement secondaire, langue anglaise",
-      en: "Bachelor's Degree in Education – Secondary English Language Teaching",
-      ar: "الإجازة في التربية – التعليم الثانوي، اللغة الإنجليزية"
+      fr: "Lettre de recommandation académique",
+      en: "Academic Recommendation Letter",
+      ar: "رسالة توصية أكاديمية"
     },
     issuer: {
-      fr: "Université Ibn Tofail – ESEF Kénitra",
-      en: "Ibn Tofail University – ESEF Kenitra",
-      ar: "جامعة ابن طفيل – المدرسة العليا للتربية والتكوين بالقنيطرة"
+      fr: "Deux professeurs",
+      en: "Two Professors",
+      ar: "أستاذان جامعيان"
     },
     year: "2026",
-    file: "assets/certificates/licence.pdf",
+    file: "assets/certificates/academic-recommendation.pdf",
     link: "",
     image: ""
-  }],
+  }
+],
 
   cv: {
     fr: "assets/cv/cv-fr.pdf",
