@@ -404,8 +404,12 @@ certificates: [
   },
 
   contact: {
-    email: "zinebmzouz@gmail.com",
-    phone: "",
-    links: []
-  }
-};
+  email: "zinebmzouz@gmail.com",
+  phone: "",
+  links: [
+    {
+      name: "LinkedIn",
+      url: "https://www.linkedin.com/in/zineb-el-jabli-62ab99455"
+    }
+  ]
+}
