@@ -12,7 +12,7 @@ window.ESRFT_UI = {
       services: "Services",
       work: "Réalisations",
       journey: "Parcours",
-      certificates: "Certificats",
+      certificates: "Certificats et lettres de recommandation",
       contact: "Contact"
     },
     titles: {
@@ -21,7 +21,7 @@ window.ESRFT_UI = {
       services: "Services",
       work: "Réalisations",
       journey: "Parcours",
-      certificates: "Certificats",
+      certificates: "Certificats et lettres de recommandation",
       contact: "Contact"
     },
     education: "Formation",
@@ -71,7 +71,7 @@ window.ESRFT_UI = {
       services: "Services",
       work: "Work",
       journey: "Background",
-      certificates: "Certificates",
+      certificates: "Certificates & Recommendations",
       contact: "Contact"
     },
     titles: {
@@ -80,7 +80,7 @@ window.ESRFT_UI = {
       services: "Services",
       work: "Work",
       journey: "Background",
-      certificates: "Certificates",
+      certificates: "Certificates & Recommendations",
       contact: "Contact"
     },
     education: "Education",
@@ -130,7 +130,7 @@ window.ESRFT_UI = {
       services: "الخدمات",
       work: "الأعمال",
       journey: "المسار",
-      certificates: "الشهادات",
+      certificates: "االشهادات ورسائل التوصية",
       contact: "التواصل"
     },
     titles: {
@@ -139,7 +139,7 @@ window.ESRFT_UI = {
       services: "الخدمات",
       work: "الأعمال",
       journey: "المسار",
-      certificates: "الشهادات",
+      certificates: "الشهادات ورسائل التوصية",
       contact: "التواصل"
     },
     education: "التكوين",
