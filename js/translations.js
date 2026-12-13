@@ -12,7 +12,7 @@ window.ESRFT_UI = {
       services: "Services",
       work: "Réalisations",
       journey: "Parcours",
-      certificates: "Certificats et lettres de recommandation",
+      certificates: "Certificats et recommandations",
       contact: "Contact"
     },
     titles: {
@@ -21,7 +21,7 @@ window.ESRFT_UI = {
       services: "Services",
       work: "Réalisations",
       journey: "Parcours",
-      certificates: "Certificats et lettres de recommandation",
+      certificates: "Certificats et recommandations",
       contact: "Contact"
     },
     education: "Formation",
