@@ -947,7 +947,7 @@
         rel: "noopener noreferrer",
         "aria-label": label
       }, socialIcon(l.type), h("span", {
-        text: label
+        text: "LinkedIn"
       })));
     })) : null, h("p", {
       class: "contact__foot",
