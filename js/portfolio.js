@@ -946,7 +946,7 @@
         target: "_blank",
         rel: "noopener noreferrer",
         "aria-label": label
-      socialIcon(l.type || String(l.name || "").toLowerCase())
+      }, socialIcon(l.type), h("span", {
         text: label
       })));
     })) : null, h("p", {
