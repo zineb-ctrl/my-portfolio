@@ -943,11 +943,13 @@
       var label = /linkedin\.com/i.test(l.url) ? "LinkedIn" : (l.name || linkLabel(l));
       return h("li", null, h("a", {
   href: safeUrl(l.url),
-  target: "_blank",
-  rel: "noopener noreferrer",
-  "aria-label": label,
-  title: label
-}, socialIcon("linkedin")));
+target: "_blank",
+rel: "noopener noreferrer",
+"aria-label": label
+}, 
+socialIcon(l.type || String(l.name || "").toLowerCase())
+text: label
+)));
     })) : null, h("p", {
       class: "contact__foot",
       text: "© " + (new Date).getFullYear() + " " + tx(p.name)
