@@ -408,9 +408,10 @@ certificates: [
     phone: "",
     links: [
       {
-        name: "LinkedIn",
-        url: "https://www.linkedin.com/in/zineb-el-jabli-62ab99455"
-      }
+  name: "LinkedIn",
+  type: "linkedin",
+  url: "https://www.linkedin.com/in/zineb-el-jabli-62ab99455"
+}
     ]
   }
 };
