@@ -406,12 +406,9 @@ certificates: [
   contact: {
     email: "zinebmzouz@gmail.com",
     phone: "",
-    links: [
-      {
-  name: "LinkedIn",
-  type: "linkedin",
-  url: "https://www.linkedin.com/in/zineb-el-jabli-62ab99455"
-}
-    ]
+    links: [{
+      type: "linkedin",
+      url: "https://www.linkedin.com/in/zineb-el-jabli-62ab99455"
+    } ]
   }
 };
