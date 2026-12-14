@@ -933,28 +933,29 @@
       "aria-live": "polite",
       text: ui("copy")
     }))) : null, phone ? h("p", {
-      class: "contact__phone"
-    }, h("a", {
-      href: "tel:" + phone.replace(/[^\d+]/g, ""),
-      dir: "ltr"
-    }, icon("phone"), phone)) : null, links.length ? h("ul", {
-      class: "contact__links"
-    }, links.map(function(l) {
-      var label = /linkedin\.com/i.test(l.url) ? "LinkedIn" : (l.name || linkLabel(l));
-      return h("li", null, h("a", {
-  href: safeUrl(l.url),
-target: "_blank",
-rel: "noopener noreferrer",
-"aria-label": label
-}, 
-socialIcon(l.type || String(l.name || "").toLowerCase())
-text: label
-)));
-    })) : null, h("p", {
-      class: "contact__foot",
-      text: "© " + (new Date).getFullYear() + " " + tx(p.name)
-    })));
-  }
+        class: "contact__phone"
+      }, h("a", {
+        href: "tel:" + phone.replace(/[^\d+]/g, ""),
+        dir: "ltr"
+      }, icon("phone"), phone)) : null, links.length ? h("ul", {
+        class: "contact__links"
+      }, links.map(function(l) {
+        var label = /linkedin\.com/i.test(l.url) ? "LinkedIn" : (l.name || linkLabel(l));
+        return h("li", null, h("a", {
+            href: safeUrl(l.url),
+            target: "_blank",
+            rel: "noopener noreferrer",
+            "aria-label": label
+          },
+          socialIcon(l.type || String(l.name || "").toLowerCase()),
+          h("span", {
+            text: label
+          })));
+      })) : null, h("p", {
+        class: "contact__foot",
+        text: "© " + (new Date).getFullYear() + " " + tx(p.name)
+      })));
+    }
   function copyEmail(e) {
     var b = e.currentTarget, label = b.querySelector("span");
     var email = String((DATA.contact || {}).email || "");
