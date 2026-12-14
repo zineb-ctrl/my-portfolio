@@ -940,14 +940,14 @@
     }, icon("phone"), phone)) : null, links.length ? h("ul", {
       class: "contact__links"
     }, links.map(function(l) {
-      var label = l.name || linkLabel(l);
+      var label = /linkedin\.com/i.test(l.url) ? "LinkedIn" : (l.name || linkLabel(l));
       return h("li", null, h("a", {
         href: safeUrl(l.url),
         target: "_blank",
         rel: "noopener noreferrer",
         "aria-label": label
       }, socialIcon(l.type), h("span", {
-        text: "LinkedIn"
+        text: label
       })));
     })) : null, h("p", {
       class: "contact__foot",
