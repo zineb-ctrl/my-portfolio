@@ -940,7 +940,7 @@
     }, icon("phone"), phone)) : null, links.length ? h("ul", {
       class: "contact__links"
     }, links.map(function(l) {
-      var label = linkLabel(l);
+      var label = l.name || linkLabel(l);
       return h("li", null, h("a", {
         href: safeUrl(l.url),
         target: "_blank",
